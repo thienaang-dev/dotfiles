@@ -6,8 +6,8 @@ font-style-bold = Bold
 font-style-italic = Italic
 font-style-bold-italic = Bold Italic
 font-feature = -calt, -liga, -dlig
-font-size = 15
-adjust-cell-height = 20%
+font-size = 16
+adjust-cell-height = 45%
 font-thicken = true
 font-thicken-strength = 0
 
