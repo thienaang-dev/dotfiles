@@ -33,6 +33,9 @@ vmap <BS> <Action>(EditorUnSelectWord)
 " Additional Misc Keymaps
 " ========================================
 
+let g:WhichKeyDesc_save_file = "<C-s> Save file"
+nmap <C-s> :w<cr>
+
 let g:WhichKeyDesc_find_files = "<leader><space> Find Files (Root Dir)"
 nmap <leader><space> <Action>(GotoFile)
 
