@@ -30,6 +30,7 @@ return {
         ignored = true,
         sources = {
           explorer = {
+            auto_close = true,
             layout = {
               layout = {
                 position = "right",
