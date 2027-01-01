@@ -42,7 +42,7 @@ tasks:
 
   - name: "starship"
     description: "Setup starship (prompt)"
-    command:  -sS https://starship.rs/install.sh | sh
+    command: -sS https://starship.rs/install.sh | sh
     reboot-required: false
 
   - name: "antidote"
@@ -80,11 +80,4 @@ tasks:
     description: "Setup BetterDisplay"
     steps:
       1. Download via: https://betterdisplaymac.com/
-    reboot-required: false
-
-  - name: "Claude Code"
-    description: "Setup Claude Code - CLI AI"
-    command: |
-        curl -fsSL https://claude.ai/install.sh | bash &&
-        claude
     reboot-required: false

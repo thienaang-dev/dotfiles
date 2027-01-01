@@ -118,14 +118,7 @@ tasks:
   - name: "SDKMAN"
     description: "Setup SDKMAN - Version management"
     command: |
-        curl -s "https://get.sdkman.io" | bash &&
-        source "$HOME/.sdkman/bin/sdkman-init.sh" &&
-        sdk install kotlin
-    reboot-required: false
-
-  - name: "Claude Code"
-    description: "Setup Claude Code - CLI AI"
-    command: |
-        curl -fsSL https://claude.ai/install.sh | bash &&
-        claude
+      curl -s "https://get.sdkman.io" | bash &&
+      source "$HOME/.sdkman/bin/sdkman-init.sh" &&
+      sdk install kotlin
     reboot-required: false
