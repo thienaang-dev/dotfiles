@@ -7,7 +7,7 @@ font-style-italic = Italic
 font-style-bold-italic = Bold Italic
 font-feature = -calt, -liga, -dlig
 font-size = 13
-adjust-cell-height = 50%
+adjust-cell-height = 45%
 
 title = " "
 window-padding-y = 0
