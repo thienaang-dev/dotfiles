@@ -1,0 +1,5 @@
+CONVERT_TO = rp2040_ce
+
+TRI_LAYER_ENABLE = yes
+
+OLED_ENABLE = yes
